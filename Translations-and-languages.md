@@ -1,22 +1,23 @@
 ## Where are stored the translations?
 Translations are stored at `_data/translations.yml` with the following structure:
 
-`slogan: 
+`slogan: `
  
-  ca: El proper gran esdeveniment Drupal a Barcelona
+  `ca: El proper gran esdeveniment Drupal a Barcelona`
 
-  en: Next big Drupal event in Barcelona
+  `en: Next big Drupal event in Barcelona`
 
-  es: El próximo gran evento Drupal en Barcelona
+  `es: El próximo gran evento Drupal en Barcelona`
 
 
-learn_more: 
+`learn_more: `
 
-  ca: descobreix més
+  `ca: descobreix més`
 
-  en: discover more
+  `en: discover more`
 
-  es: descubre más`
+  `es: descubre más`
+
 
 
 ## How to load translations?
