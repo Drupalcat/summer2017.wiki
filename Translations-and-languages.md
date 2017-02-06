@@ -13,20 +13,20 @@ learn_more:
 ## How to load translations?
 
 To load a translation in any place it is needed to use:
-`site.data.translations.KEY["LANGUAGE"]`
-For instance, to load catalan version of _slogan_ you need to use `site.data.translations.slogan["ca"]`.
+`{{ site.data.translations.KEY["LANGUAGE"] }}`
+For instance, to load catalan version of _slogan_ you need to use `{{ site.data.translations.slogan["ca"] }}`.
 In order to write less code the variable _T_ is defined in the main layouts (landing.html and default.html) like:
-{% assign T = site.data.translations %}
+`{% assign T = site.data.translations %}`
 This definition lets us load translations as follows:
-`T.slogan["ca"]`
+`{{ T.slogan["ca"] }}`
 or using the _current_language_ 
-`T.slogan[current_language]`
+`{{ T.slogan[current_language] }}`
 variable or _page.language_ variable
-`T.slogan[page.language]`
+`{{ T.slogan[page.language] }}`
 
 ## Who sets or defines _current_language_?
 
-`get-current-language.html` in _includes directoy sets _current_language_. It parses the url and uses the first element after the base url to detect the language of the site. This element is checked agains _site.enabled_languages_ (from _config.yml). If the element is not in _site.enabled_languages_, site default language is provided.
+_get-current-language.html_ in _includes directoy sets _current_language_. It parses the url and uses the first element after the base url to detect the language of the site. This element is checked agains _site.enabled_languages_ (from _config.yml). If the element is not in _site.enabled_languages_, site default language is provided.
 
 ### What's the site default language?
 In _config.yml is defined _site.enabled_languages_. For instance: `enabled_languages: ["ca", "en", "es"]`
