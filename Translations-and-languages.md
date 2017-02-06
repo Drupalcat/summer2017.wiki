@@ -1,5 +1,6 @@
 ## Where are stored the translations?
 Translations are stored at `_data/translations.yml` with the following structure:
+
 `
 slogan: 
  
