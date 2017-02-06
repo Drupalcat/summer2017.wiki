@@ -48,7 +48,7 @@ variable or _page.language_ variable
 
 ## Who sets or defines _current_language_?
 
-_get-current-language.html_ in "_"includes directoy sets _current_language_. It parses the url and uses the first element after the base url to detect the language of the site. This element is checked agains _site.enabled_languages_ (from _config.yml). If the element is not in _site.enabled_languages_, site default language is provided.
+_get-current-language.html_ in '_'includes directoy sets _current_language_. It parses the url and uses the first element after the base url to detect the language of the site. This element is checked agains _site.enabled_languages_ (from _config.yml). If the element is not in _site.enabled_languages_, site default language is provided.
 
 ### What's the site default language?
 In _config.yml is defined _site.enabled_languages_. For instance: `enabled_languages: ["ca", "en", "es"]`
