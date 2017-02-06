@@ -23,15 +23,27 @@ Translations are stored at `_data/translations.yml` with the following structure
 ## How to load translations?
 
 To load a translation in any place it is needed to use:
+
 `{{ site.data.translations.KEY["LANGUAGE"] }}`
-For instance, to load catalan version of _slogan_ you need to use `{{ site.data.translations.slogan["ca"] }}`.
+
+For instance, to load catalan version of _slogan_ you need to use 
+
+`{{ site.data.translations.slogan["ca"] }}`.
+
 In order to write less code the variable _T_ is defined in the main layouts (landing.html and default.html) like:
+
 `{% assign T = site.data.translations %}`
+
 This definition lets us load translations as follows:
+
 `{{ T.slogan["ca"] }}`
+
 or using the _current_language_ 
+
 `{{ T.slogan[current_language] }}`
+
 variable or _page.language_ variable
+
 `{{ T.slogan[page.language] }}`
 
 ## Who sets or defines _current_language_?
