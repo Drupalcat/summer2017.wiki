@@ -3,20 +3,20 @@ Translations are stored at `_data/translations.yml` with the following structure
 
 `slogan: `
  
-  &nbsp;`ca: El proper gran esdeveniment Drupal a Barcelona`
+  &nbsp;&nbsp;`ca: El proper gran esdeveniment Drupal a Barcelona`
 
-  &nbsp;`en: Next big Drupal event in Barcelona`
+  &nbsp;&nbsp;`en: Next big Drupal event in Barcelona`
 
-  &nbsp;`es: El próximo gran evento Drupal en Barcelona`
+  &nbsp;&nbsp;`es: El próximo gran evento Drupal en Barcelona`
 
 
 `learn_more: `
 
-  `ca: descobreix més`
+  &nbsp;&nbsp;`ca: descobreix més`
 
-  `en: discover more`
+  &nbsp;&nbsp;`en: discover more`
 
-  `es: descubre más`
+  &nbsp;&nbsp;`es: descubre más`
 
 
 
